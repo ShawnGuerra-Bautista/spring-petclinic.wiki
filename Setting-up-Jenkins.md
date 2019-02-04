@@ -28,16 +28,22 @@ Add the appropriate directory
 ![](https://user-images.githubusercontent.com/23643192/52242568-0e87b380-28a5-11e9-8a8e-acc1a16f5677.png)
 ![](https://user-images.githubusercontent.com/23643192/52242618-2b23eb80-28a5-11e9-8f93-dbc191dd50ac.png)
 ![](https://user-images.githubusercontent.com/23643192/52242667-48f15080-28a5-11e9-945e-cd18ef2e95f9.png)
+
 Add "cobertura:cobertura -Dcobertura.report.format=xml" to the goals sections
 ![](https://user-images.githubusercontent.com/23643192/52242723-6de5c380-28a5-11e9-8dd3-760685fbb369.png)
+
 Add all of these
 ![](https://user-images.githubusercontent.com/23643192/52242802-aa192400-28a5-11e9-8f44-cda89e144893.png)
+
 Add this directory
 ![](https://user-images.githubusercontent.com/23643192/52242884-e3ea2a80-28a5-11e9-8dfd-f1c2fc1291e9.png)
+
 Add cobertura to the publish coverage report
 ![](https://user-images.githubusercontent.com/23643192/52242916-fa908180-28a5-11e9-93fe-ada08d3b4884.png)
+
 Add this directory
 ![](https://user-images.githubusercontent.com/23643192/52242940-14ca5f80-28a6-11e9-9025-780e819286ec.png)
+
 Add Java and Maven for static analysis tools
 ![](https://user-images.githubusercontent.com/23643192/52242954-26ac0280-28a6-11e9-867a-6f61881b9d18.png)
 
